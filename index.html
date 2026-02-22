@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Birthday | ESA OKE</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0a1931,#16213e);
+font-family:Georgia, serif;
+color:gold;
+}
+
+/* main card */
+
+.card{
+
+background:white;
+color:#16213e;
+padding:50px;
+border-radius:15px;
+width:600px;
+text-align:center;
+box-shadow:0 0 40px rgba(0,0,0,0.5);
+position:relative;
+overflow:hidden;
+
+}
+
+/* royal line */
+
+.card::before{
+
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:8px;
+background:gold;
+
+}
+
+/* crown */
+
+.crown{
+
+font-size:50px;
+margin-bottom:10px;
+
+}
+
+/* name */
+
+.name{
+
+font-size:38px;
+font-weight:bold;
+margin-bottom:10px;
+
+}
+
+/* button */
+
+button{
+
+margin-top:20px;
+padding:12px 30px;
+font-size:16px;
+background:#16213e;
+color:white;
+border:none;
+border-radius:25px;
+cursor:pointer;
+
+}
+
+/* letter */
+
+.letter{
+
+margin-top:25px;
+display:none;
+font-size:18px;
+line-height:1.7;
+
+animation:fade 2s;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* footer */
+
+.footer{
+
+margin-top:30px;
+font-style:italic;
+color:gray;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="crown">👑</div>
+
+<div class="name">
+
+TEMITOPE OLUBUNMI<br>
+AKA ESA OKE
+
+</div>
+
+<div>
+
+A Royal Celebration
+
+</div>
+
+<button onclick="showLetter()">
+
+Open Royal Message
+
+</button>
+
+
+<div class="letter" id="letter">
+
+On this special day,<br><br>
+
+A king was born into this world.<br><br>
+
+Not just to live,<br>
+but to lead, inspire, and conquer.<br><br>
+
+May your name command respect.<br>
+May your life attract success.<br>
+May your future shine like gold.<br><br>
+
+Never forget — you are royalty.<br><br>
+
+Happy Birthday, ESA OKE.
+
+</div>
+
+
+<div class="footer">
+
+With pride and love.
+
+</div>
+
+</div>
+
+
+<script>
+
+function showLetter(){
+
+document.getElementById("letter").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
